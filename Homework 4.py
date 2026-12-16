@@ -1,7 +1,9 @@
-alpha=input("Please enter any singular character to see if it is in the alphabet: ")
-if alpha==[]"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"]:
-    print("Your character is in the alphabet")
-else:
-    print("Your character is not in the alphabet")
-
-#Hi Nikita I really struggled with this one could we go over it at some point tommorow
+num=int(input("Please enter a number: "))
+#Temp so that the reverse doesn't affect the num
+temp=num
+reverse=0
+while temp>0:
+    digit=temp%10
+    reverse=reverse*10+digit
+    temp //=10
+print("The reverse of your amazing number",num,"is",reverse)
